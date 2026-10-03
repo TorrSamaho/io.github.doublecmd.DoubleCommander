@@ -66,8 +66,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/doublecmd/doublecmd.git
-        tag: v1.2.8
-        commit: d5756c496fe590fdbe888aa5a0e78b5f64e0fa2d
+        tag: v1.2.9
+        commit: b583211ddfb57fe4be3673b3ffaed77f0a04e0b3
         # This is necessary for "git2revisioninc.cmd" to work, i.e., to determine "Revision" and "Commit".
         disable-shallow-clone: true
       - type: file
